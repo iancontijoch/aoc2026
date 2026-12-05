@@ -3,3 +3,4 @@
 /.env
 *.webarchive
 *.html
+.vscode/settings.json

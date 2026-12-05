@@ -1,0 +1,10 @@
+== part 1 ==
+
+> 203 ms
+answer: 8078
+That's not the right answer; your answer is too high.
+
+
+> 611 ms
+answer: 7936
+That's the right answer!
