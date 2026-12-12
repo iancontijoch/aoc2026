@@ -50,7 +50,7 @@ def compute(s: str, point: str, points: tuple[tuple[str, int, int], ...]) -> str
     
     sol.add(px >= 0, py >=0)
     for p, x, y in points:
-        d =_bfs(p, point, G)
+        d = _bfs(p, point, G)
         sol.add(abs(x - px) + abs(y - py) == d)
     
     if sol.check() == z3.sat:
